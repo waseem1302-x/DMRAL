@@ -11,9 +11,6 @@ import utils
 from utils import prompt, model_config, tool
 from typing import List, Dict, Any, Tuple, Optional
 
-
-
-
 recover_column_headers = recover_column_headers_prompt | llm
 
 

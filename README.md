@@ -21,6 +21,12 @@ Each benchmark adapts an existing text-to-SQL dataset into a more realistic sett
 
 - **Questions and Labels:**  
 The associated questions, relevant tables, and answers are located in the `dataset/label` directory. 
+
+- **Trained models:** 
+  Download [**Coverage Scoring Function Models**](https://drive.google.com/drive/u/0/folders/1YtP7GuXNfrIkJCsCqOjpxN54dFo2D17-) and put them under code/checkpoint
+
+- **LLM config:**
+  Modify "api_key" in model_config.py located in the `code/utils` directory.
 ---
 
 ## 🚀 Running the DMRAL Framework
