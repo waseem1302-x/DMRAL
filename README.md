@@ -17,7 +17,7 @@ Each benchmark adapts an existing text-to-SQL dataset into a more realistic sett
 ### Setup
 
 - **Table collection:**  
-  Download the benchmark files and place them in a `tables` subdirectory within the corresponding dataset folder.
+  Download the benchmark table files and place the CSV files under the corresponding datalake directory, e.g., `dataset/datalake/spiderwild/` or `dataset/datalake/birdwild/`.
 
 - **Questions and Labels:**  
 The associated questions, relevant tables, and answers are located in the `dataset/label` directory. 
@@ -42,11 +42,10 @@ pip install -r requirements.txt
 ```
 
 ### 2. Running the Full Pipeline
-> **Note**: Before running the `bash.sh`, make sure to update the `dataset_name` variable by speficifying the dataset name (e.g., "spiderwild").
+> **Note**: Before running `bash.sh`, update both `PYTHONPATH` and `dataset_name` in `code/bash.sh`. Set `PYTHONPATH` to the absolute path of the `code` directory, and set `dataset_name` to either `spiderwild` or `birdwild`.
 
 ```bash
-cd code
-bash bash.sh
+bash code/bash.sh
 ```
 
 ## Contact

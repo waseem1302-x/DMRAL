@@ -1,5 +1,7 @@
 #!/bin/bash
 
+cd "$(dirname "$0")/.."
+
 # set it as the path of the "code" directory 
 export PYTHONPATH=xx
 
