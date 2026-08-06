@@ -186,10 +186,8 @@ if __name__=="__main__":
 
     tables = read_json(f'../../dataset/data/{dataset_name}/dev_tables.json')
 
-    filtered_tabs = pickle.load(open(f'../../dataset/data/{dataset_name}/delete.pkl', 'rb'))
-
     # schema_elements = {tables[t]['table_name_original']: serialize_table(tables[t]).strip() for t in tables}
-    schema_elements = {t: serialize_table(tables[t]).strip() for t in tables if t not in filtered_tabs}
+    schema_elements = {t: serialize_table(tables[t]).strip() for t in tables}
 
 
     faiss_fpath  = f"index/{dataset_name}_faiss_store"
