@@ -133,8 +133,9 @@ if __name__=='__main__':
 
       if not success:
           print(f"❌ Failed after {MAX_RETRIES} retries for question: {q}")
-
-      missing_table_dict[q] = missing_tables
+          missing_table_dict[q] = []
+      else:
+          missing_table_dict[q] = missing_tables
 
   print(f'infer total time is {total_time}')
   pickle.dump([missing_table_dict, total_time], open(sql_saved_path, 'wb') )
